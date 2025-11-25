@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShare</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1 class="title">BookShare</h1>
+    </header>
+    <div class="container">
+        <div class="main-container">
+            <h2 class="book-title">Rich Dad Poor Dad</h2>
+            <h3 class="book-author">Mathew</h3>
+            <p class="description"> Consequuntur voluptas quibusdam distinctio laborum officiis! Ad, laborum accusamus dolorem quo aliquam doloremque, excepturi voluptatibus assumenda iste qui ut omnis id eos. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sapiente rem adipisci quas, ad atque repellendus eos, totam saepe necessitatibus veniam enim nostrum mollitia delectus voluptatum perferendis omnis maxime inventore</p>
+            <button class="delete" onclick="deletebook(event)">Delete</button>
+        </div>
+    </div>
+
+    <div class="popup-overlay"></div>
+    <div class="popup-box">
+        <h2>Add Book</h2>
+        <input id="book-title-input" type="text" placeholder="Book Title">
+        <input type="text" id="book-author-input" placeholder="Book Author">
+        <textarea placeholder="Short Description" id="description-input"></textarea>
+        <button id="addbtn">Add</button>
+        <button id="delete" >Cancel</button>
+
+    </div>
+     <button class="add-button" id="add-popup-button" onclick="add()">+</button>
+
+    <script src="index.js"></script>
+</body>
+</html>

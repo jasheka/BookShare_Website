@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+}
+header{
+    background-color: rgba(250, 7, 39, 0.753);
+    padding: 8px;
+    color: black;
+    padding-left: 20px;
+}
+.container{
+    margin-top: 30px;
+    
+}
+.main-container{
+    width: 20%;     /*tab - 35%*/
+    padding: 20px;
+    background-color:rgba(250, 7, 39, 0.753) ;
+    border-radius: 10px;
+    margin-left: 30px; 
+    display: inline-block;
+    vertical-align: top;
+}
+.book-title{
+    padding-bottom: 5px;
+}
+.book-author{
+    padding-bottom: 10px;
+}
+.delete{
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-top: 10px;
+    border-radius: 5px;
+   background-color: black;
+   color:rgba(250, 7, 39, 0.753);
+   border: none;
+}
+.add-button{
+    border-radius: 100%;
+    border: none;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: rgba(250, 7, 39, 0.753);
+    font-size: 40px;
+    position: fixed;
+    right: 30px;
+    bottom: 20px;
+}
+.popup-overlay{
+    background-color: black;
+    position: absolute;
+    top: 0;
+    opacity: 0.8;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    display: none;
+}
+.popup-box{
+    background-color: rgba(250, 7, 39, 0.753);
+    width: 25%;
+    position: absolute;
+    left: 40%;
+    bottom:35%;
+    padding: 40px;
+    z-index: 2;
+    border-radius: 10px;
+    display: none;
+}
+#book-title-input{
+   background: none;
+   border: none;
+   border-bottom: 2px solid black;
+   margin-bottom: 20px;
+   width: 100%;
+   padding-top: 20px;
+}
+#book-author-input{
+    background: none;
+   border: none;
+   border-bottom: 2px solid black;
+   margin-bottom: 20px;
+   width: 100%;
+}
+#description-input{
+   background: none;
+   border: 2px solid black;
+   margin-top:5px;
+   width: 95%;
+   padding: 10px;
+}
+#addbtn{
+    margin-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-right: 5px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+#delete{
+    margin-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+#book-title-input::placeholder{
+    color: black;
+    font-size: 15px;
+}
+#book-author-input::placeholder{
+    color: black;
+    font-size: 15px;
+}
+#description-input::placeholder{
+    color: black;
+    font-size: 15px;
+}
+.popup-box input:focus{
+    outline: none;
+}
+.popup-box textarea:focus{
+    outline: none;
+}
